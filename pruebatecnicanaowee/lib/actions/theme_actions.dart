@@ -1,0 +1,3 @@
+class ToggleTheme {
+  const ToggleTheme();
+}
